@@ -1,0 +1,37 @@
+@import url('https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&family=Inter:wght@400;500;700;900&family=Caveat:wght@400;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+@import "tailwindcss";
+
+@layer base {
+  body {
+    @apply font-sans bg-[#0a0a0a] text-zinc-100 selection:bg-zinc-700 antialiased;
+  }
+}
+
+@theme {
+  --font-sans: "Inter", "Helvetica Neue", Arial, sans-serif;
+  --font-serif: "Playfair Display", "Georgia", serif;
+  --font-logo: "UnifrakturMaguntia", cursive;
+  --font-script: "Caveat", cursive;
+  --color-primary: #0a0a0a;
+  --color-secondary: #0f0f0f;
+  --color-zinc-950: #09090b;
+  --color-bone: #F9F6EE;
+  --color-silver: #C0C0C0;
+}
+
+/* Custom scrollbar for dark theme */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0a0a0a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #27272a;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #3f3f46;
+}
